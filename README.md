@@ -1,1 +1,3 @@
-# Library-Management-System
+## Library Management System with Python and MySQL Database Connectivity
+# Description:
+  
