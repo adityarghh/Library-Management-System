@@ -20,7 +20,7 @@ Remove borrowers from the system if necessary.
 
 Allow borrowers to borrow books by linking the borrower's membership ID to the book details.
 Record the due date for each borrowed book and handle overdue books.
-Implement a mechanism for borrowers to return books, updating the database accordingly.
+Implement a mechanism for borrowers to return books, updating the database accordingly. 
 
 4. Book Search and Availability
 
